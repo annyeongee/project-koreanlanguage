@@ -1,5 +1,5 @@
 ###### Other Language
-[English](https://github.com/dkssud-dus/webRedesign-National_Institute_of_Korean_Language/blob/main/README_en.md) | [한국어](https://github.com/dkssud-dus/webRedesign-National_Institute_of_Korean_Language/blob/main/README.md) | [日本語](https://github.com/dkssud-dus/webRedesign-National_Institute_of_Korean_Language/blob/main/README_ja.md)
+[English](https://github.com/annyeongee/project-koreanlanguage/blob/main/README_en.md) | [한국어](https://github.com/annyeongee/project-koreanlanguage/blob/main/README.md) | [日本語](https://github.com/annyeongee/project-koreanlanguage/blob/main/README_ja.md)
 
 <br/><br/><br/>
 
@@ -14,9 +14,9 @@
 <br/><br/><br/>
 
 ## Link
-- 바로가기 (Web-site): https://dkssud-dus.github.io/webRedesign-National_Institute_of_Korean_Language/index.html
-- 기획서 (Figma Slide): https://www.figma.com/deck/tHOKI4lWpkdXqijI0FIqNv/-webRedesign--National-Institute-of-Korean-Language--Project-Brief-?node-id=0-44&t=BXhtAR5lNQp24TqW-1
-- 디자인 시안 (Figma): https://www.figma.com/design/eaGRSDiJKHc7iloTXFowZh/-webRedesign--National-Institute-of-Korean-Language--Design-Brief-?node-id=3-2&t=wDYWp7qvkI2iUQNm-1
+- 바로가기 (Web-site): https://annyeongee.github.io/project-koreanlanguage/index.html
+- 기획서 (Figma Slide): https://www.figma.com/deck/tHOKI4lWpkdXqijI0FIqNv
+- 디자인 시안 (Figma): https://www.figma.com/design/eaGRSDiJKHc7iloTXFowZh/project-koreanlanguage?m=auto&t=y4JyuIv1TENEOeXH-1
 
 <br/>
 
@@ -119,7 +119,7 @@
 
 <br/>
 
-### [Main Page](https://dkssud-dus.github.io/webRedesign-National_Institute_of_Korean_Language/index.html)
+### [Main Page](https://annyeongee.github.io/project-koreanlanguage/index.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -241,7 +241,7 @@
 
 <br/>
 
-### Sub Page: Main Page for foreigners: [en](https://dkssud-dus.github.io/webRedesign-National_Institute_of_Korean_Language/index_en.html) / [ja](https://dkssud-dus.github.io/webRedesign-National_Institute_of_Korean_Language/index_ja.html)
+### Sub Page: Main Page for foreigners: [en](https://annyeongee.github.io/project-koreanlanguage/index_en.html) / [ja](https://annyeongee.github.io/project-koreanlanguage/index_ja.html)
 <details>
   <summary>Click to expand</summary>
 
@@ -336,7 +336,7 @@
 
 <br/>
 
-### [Sub Page: 다듬은 말](https://dkssud-dus.github.io/webRedesign-National_Institute_of_Korean_Language/pages/wordImprove_Korean.html)
+### [Sub Page: 다듬은 말](https://annyeongee.github.io/project-koreanlanguage/pages/wordImprove_Korean.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -366,7 +366,7 @@
 <br/>
 
 ## Contact
-- GitHub: https://github.com/dkssud-dus
+- GitHub: https://github.com/annyeongee
 - Email: annyeong.dev@gmail.com
 - LinkedIn: https://www.linkedin.com/in/annyeongee/
 
